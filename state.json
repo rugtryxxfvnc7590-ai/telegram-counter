@@ -13,35 +13,35 @@
   },
   "group_snapshot_sync": {
     "date": "2026-12-01",
-    "run_at": "2026-12-01 00:45:32",
+    "run_at": "2026-12-01 01:00:52",
     "completed_groups": [
       "群二",
       "群三"
     ],
     "violation_receipt_groups": {
       "群二": {
-        "run_key": "46465496120:1",
-        "checked_at": "2026-12-01 00:45:33",
+        "run_key": "46468393482:1",
+        "checked_at": "2026-12-01 01:00:53",
         "bot_user_id": 8755020155,
         "confirmed_replies": 0
       },
       "群三": {
-        "run_key": "46465496120:1",
-        "checked_at": "2026-12-01 00:45:33",
+        "run_key": "46468393482:1",
+        "checked_at": "2026-12-01 01:00:53",
         "bot_user_id": 8755020155,
         "confirmed_replies": 0
       }
     },
     "cutoff_receipt_groups": {
       "群二": {
-        "run_key": "46465496120:1",
-        "checked_at": "2026-12-01 00:45:33",
+        "run_key": "46468393482:1",
+        "checked_at": "2026-12-01 01:00:53",
         "bot_user_id": 8755020155,
         "confirmed": 0
       },
       "群三": {
-        "run_key": "46465496120:1",
-        "checked_at": "2026-12-01 00:45:33",
+        "run_key": "46468393482:1",
+        "checked_at": "2026-12-01 01:00:53",
         "bot_user_id": 8755020155,
         "confirmed": 0
       }

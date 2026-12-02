@@ -13,35 +13,35 @@
   },
   "group_snapshot_sync": {
     "date": "2026-12-02",
-    "run_at": "2026-12-02 13:45:29",
+    "run_at": "2026-12-02 14:00:58",
     "completed_groups": [
       "群二",
       "群三"
     ],
     "violation_receipt_groups": {
       "群二": {
-        "run_key": "46819410817:1",
-        "checked_at": "2026-12-02 13:45:30",
+        "run_key": "46821303378:1",
+        "checked_at": "2026-12-02 14:01:00",
         "bot_user_id": 8755020155,
         "confirmed_replies": 0
       },
       "群三": {
-        "run_key": "46819410817:1",
-        "checked_at": "2026-12-02 13:45:30",
+        "run_key": "46821303378:1",
+        "checked_at": "2026-12-02 14:01:01",
         "bot_user_id": 8755020155,
         "confirmed_replies": 0
       }
     },
     "cutoff_receipt_groups": {
       "群二": {
-        "run_key": "46819410817:1",
-        "checked_at": "2026-12-02 13:45:30",
+        "run_key": "46821303378:1",
+        "checked_at": "2026-12-02 14:01:00",
         "bot_user_id": 8755020155,
         "confirmed": 0
       },
       "群三": {
-        "run_key": "46819410817:1",
-        "checked_at": "2026-12-02 13:45:30",
+        "run_key": "46821303378:1",
+        "checked_at": "2026-12-02 14:01:01",
         "bot_user_id": 8755020155,
         "confirmed": 0
       }
@@ -103,19 +103,19 @@
     }
   },
   "website_sync": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "groups": {
       "群二": {
-        "digest": "fdc1305635f7f45caa121b821a844f79b3cc7a44184a606406ce6905b01b6030",
+        "digest": "57918b9ca823891318e3ba1064042ce4be3c88faa2fd274ac9c1bfe8cb9e302a",
         "sourceRevision": 1,
         "acknowledged": true,
-        "acknowledged_at": "2026-12-01T14:00:52.418999+08:00"
+        "acknowledged_at": "2026-12-02T14:01:02.082168+08:00"
       },
       "群三": {
-        "digest": "b7fa66fd91f7a5c1b61e1f10a273b28cd7b127265577396d84fdd6eba4ddc038",
+        "digest": "25bb72682cfab915b68acc0cd62f4fe95d25fc029a478c9b45bff8e592b9c56b",
         "sourceRevision": 1,
         "acknowledged": true,
-        "acknowledged_at": "2026-12-01T14:00:52.672045+08:00"
+        "acknowledged_at": "2026-12-02T14:01:02.284080+08:00"
       }
     }
   },

@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "offset": 364626569,
   "groups": {
     "-1003218974409": {
@@ -12,106 +12,75 @@
     }
   },
   "group_snapshot_sync": {
-    "date": "2026-12-09",
-    "run_at": "2026-12-09 23:45:33",
+    "date": "2026-12-10",
+    "run_at": "2026-12-10 00:00:55",
     "completed_groups": [
       "群二",
       "群三"
     ],
     "violation_receipt_groups": {
       "群二": {
-        "run_key": "48340298690:1",
-        "checked_at": "2026-12-09 23:45:34",
+        "run_key": "48343502582:1",
+        "checked_at": "2026-12-10 00:00:56",
         "bot_user_id": 8755020155,
         "confirmed_replies": 0
       },
       "群三": {
-        "run_key": "48340298690:1",
-        "checked_at": "2026-12-09 23:45:34",
+        "run_key": "48343502582:1",
+        "checked_at": "2026-12-10 00:00:56",
         "bot_user_id": 8755020155,
         "confirmed_replies": 0
       }
     },
     "cutoff_receipt_groups": {
       "群二": {
-        "run_key": "48340298690:1",
-        "checked_at": "2026-12-09 23:45:34",
+        "run_key": "48343502582:1",
+        "checked_at": "2026-12-10 00:00:56",
         "bot_user_id": 8755020155,
         "confirmed": 0
       },
       "群三": {
-        "run_key": "48340298690:1",
-        "checked_at": "2026-12-09 23:45:34",
+        "run_key": "48343502582:1",
+        "checked_at": "2026-12-10 00:00:56",
         "bot_user_id": 8755020155,
         "confirmed": 0
       }
     }
   },
   "owner_daily_lists": {
-    "date": "2026-12-09",
-    "groups": {
-      "群二": {
-        "sent": true,
-        "sent_at": "2026-12-09 19:00:56",
-        "count": 0,
-        "trigger": "19:00",
-        "limit": 30,
-        "links": [],
-        "slots": [],
-        "message_id": 3937,
-        "owner_chat_id": "8614747348",
-        "text": "群二（12月9日）互推名单，共 0 条\n\n今日没有合格互推链接",
-        "roster_capacity": 0,
-        "vacant_positions": {},
-        "withdrawn_message_ids": []
-      },
-      "群三": {
-        "sent": true,
-        "sent_at": "2026-12-09 19:00:56",
-        "count": 0,
-        "trigger": "19:00",
-        "limit": 30,
-        "links": [],
-        "slots": [],
-        "message_id": 3938,
-        "owner_chat_id": "8614747348",
-        "text": "群三（12月9日）互推名单，共 0 条\n\n今日没有合格互推链接",
-        "roster_capacity": 0,
-        "vacant_positions": {},
-        "withdrawn_message_ids": []
-      }
-    }
+    "date": "2026-12-10",
+    "groups": {}
   },
   "capacity_replies": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "groups": {
       "群二": {},
       "群三": {}
     }
   },
   "edited_link_receipts": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "groups": {
       "群二": {},
       "群三": {}
     }
   },
   "violation_replies": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "groups": {
       "群二": {},
       "群三": {}
     }
   },
   "replacement_replies": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "groups": {
       "群二": {},
       "群三": {}
     }
   },
   "daily_rosters": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "groups": {
       "群二": {
         "slots": [],
@@ -151,7 +120,7 @@
     }
   },
   "cutoff_announcements": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "groups": {}
   },
   "website_deletions": {

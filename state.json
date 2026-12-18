@@ -13,39 +13,11 @@
   },
   "group_snapshot_sync": {
     "date": "2026-12-18",
-    "run_at": "2026-12-18 23:15:54",
+    "run_at": "2026-12-18 23:18:30",
     "completed_groups": [
       "群二",
       "群三"
-    ],
-    "violation_receipt_groups": {
-      "群二": {
-        "run_key": "50324287114:1",
-        "checked_at": "2026-12-18 23:15:55",
-        "bot_user_id": 8755020155,
-        "confirmed_replies": 0
-      },
-      "群三": {
-        "run_key": "50324287114:1",
-        "checked_at": "2026-12-18 23:15:56",
-        "bot_user_id": 8755020155,
-        "confirmed_replies": 0
-      }
-    },
-    "cutoff_receipt_groups": {
-      "群二": {
-        "run_key": "50324287114:1",
-        "checked_at": "2026-12-18 23:15:55",
-        "bot_user_id": 8755020155,
-        "confirmed": 0
-      },
-      "群三": {
-        "run_key": "50324287114:1",
-        "checked_at": "2026-12-18 23:15:56",
-        "bot_user_id": 8755020155,
-        "confirmed": 0
-      }
-    }
+    ]
   },
   "owner_daily_lists": {
     "date": "2026-12-18",
